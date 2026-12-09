@@ -90,7 +90,11 @@
     "footnotes": "셀 · 문단의 [n] 표시는 뺐고 footnotes 에 본문과 불린 위치를 둠.",
     "strikethrough": "취소선(<del>) 글자는 ~~ ~~ 로 감쌈(지금은 문단 · 각주에만 있음, 표 안에는 없음).",
     "section_text": "sections[].text 는 그 절의 표 밖 문단 글(목록은 줄바꿈으로 나눔).",
-    "main_section": "2"
+    "main_section": "2",
+    "main_sections": [
+      "2"
+    ],
+    "repairs": "원문 표의 칸 수가 머리글과 안 맞는 행만 고침(repairs). 고친 행은 uncertain_rows 에 까닭과 함께 적음(row 는 rows 기준 0부터)."
   },
   "sections": [
     {
@@ -121,7 +125,9 @@
           "merged_cells": [
             {"row": 0, "rowspan": 4, "colspan": 1, "value": "자갈", "column": "보너스"}
           ],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -147,7 +153,9 @@
             ["레몬나무", "163350골드", "8시간", "레몬", "1691", "나무 넝쿨, 씨앗, 찻잎", ""]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -173,7 +181,9 @@
             ["큰 호두나무", "57480골드", "6시간", "65340", "씨앗, 묘목, 찻잎", ""]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -196,7 +206,9 @@
             ["거위", "", "유기농 거위 사료를 줄 때마다 수확 가능", "거위털", "", "", ""]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -216,7 +228,9 @@
             ["누에고치", "53230골드", "8시간", "1203", "나무 넝쿨, 노란장미", "3246골드(3개)"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -256,7 +270,9 @@
             {"row": 2, "rowspan": 2, "colspan": 1, "value": "2784", "column": "획득 시 경험치"},
             {"row": 2, "rowspan": 2, "colspan": 1, "value": "", "column": "로빈샵 구입 비용"}
           ],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -278,7 +294,9 @@
             ["묵직한 파란 떡밥", "Lv.35", "1500골드", "7시간", "?", "상어(0~3개), 고래(0~3개)", "없음", "3522골드(3개)\n5280골드(3개)"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -313,7 +331,9 @@
             ["흰 산호", "", "1,104골드(3개)"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -338,7 +358,9 @@
             ["양고기", "", "", ""]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -364,7 +386,9 @@
           "merged_cells": [
             {"row": 1, "rowspan": 5, "colspan": 1, "value": "채굴장 럭키 보너스", "column": "획득 방법"}
           ],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -451,7 +475,9 @@
             ["연어 플랫브레드", "알루미늄 원석(4)", "채굴장"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -472,7 +498,9 @@
             ["별님의 미미표 베리 베지 파르페", "소금(6)/상어(4)", "채굴장/낚시"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -493,7 +521,9 @@
             ["하얀 늪지 감자 스프", "광천수(3)", "채굴장"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -513,7 +543,9 @@
             ["별님의 수제 소시지 바베큐", "흙(5), 철(5), 광천수(5)", "채굴장 수확"]
           ],
           "merged_cells": [],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     },
@@ -596,7 +628,9 @@
             {"row": 43, "rowspan": 9, "colspan": 1, "value": "비법서 파랑", "column": "분류"},
             {"row": 52, "rowspan": 7, "colspan": 1, "value": "비법서 보라", "column": "분류"}
           ],
-          "irregular_rows": []
+          "irregular_rows": [],
+          "repairs": [],
+          "uncertain_rows": []
         }
       ]
     }
